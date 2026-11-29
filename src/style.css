@@ -5,6 +5,13 @@
     --background-color: #fff;
     --text-color: #222;
     --font-family: Arial, sans-serif;
+    --sidebar-width: 250px;
+    --sidebar-text: white;
+    --sidebar-hovering: #334155;
+    --sidebar-active: #e11010;
+    --sidebar-background-color: #1e243b;
+    --main-background-color:#f8fafc;
+    --main-text-color:#1e293b;
 }
 
 /* RESET */
@@ -34,32 +41,15 @@ img {
     display: block;
 }
 
-/* Layout */
-
-header {
-}
-
-nav {
-}
-
-main {
-}
-
-section {
-}
-
-footer {
-}
-
 /* Components used*/
 
 .sidebar {
     position: fixed;
     top: 0;
     left: 0;
-    width: 250px;
+    width: var(--sidebar-width);
     height: 100vh;
-    background-color: #6031b8;
+    background-color: var(--sidebar-background-color);
     color: white;
     padding: 20px;
 
@@ -67,8 +57,68 @@ footer {
     flex-direction: column;
 }
 
-.main {
+.sidebar-header{
 
+}
+
+.sidebar-navigation{
+    margin-top: 20px;
+}
+
+.sidebar-navigation a {
+    display: block;
+    padding: 12px 15px;
+
+    color: var(--sider-text);
+
+}
+
+.sidebar-navigation a:hover {
+    background-color: var(--sidebar-hovering);
+
+}
+
+.sidebar-navigation a.active {
+    background-color: var(--sidebar-active);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+    background-color: var(--main-background-color);
+    color: var(--main-text-color);
+}
+
+.main section {
+    min-height: 100vh;
+    padding: 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.main h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.main h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.main h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+
+.main p {
+    max-width: 800px;
+    margin-bottom: 15px;
 }
 
 /* Responsive Design for different Devices*/
