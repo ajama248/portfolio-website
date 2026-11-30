@@ -155,35 +155,105 @@ img {
 
 .main section {
     min-height: 100vh;
-    padding: 60px;
+    padding: 4rem 3rem;
 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .main h1 {
     font-size: 3rem;
-    margin-bottom: 20px;
+    margin-bottom: 1.5rem;
 }
 
 .main h2 {
     font-size: 2rem;
-    margin-bottom: 20px;
+    margin-bottom: 1.5rem;
 }
 
 .main h3 {
     font-size: 1.25rem;
-    margin-bottom: 10px;
+    margin-bottom: 0.75rem;
 }
 
 
 .main p {
-    max-width: 800px;
-    margin-bottom: 15px;
+    color: var(--secondary-text);
+    line-height: 1.8;
 }
+
+
+/* Buttons */
+
+/* same structure for both buttons initially*/
+.btn-one,
+.btn-two {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.btn-one {
+    background-color: var(--sidebar-active);
+    color: white;
+    border: 1px solid transparent;
+}
+
+.btn-one:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-two {
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-two:hover {
+    background-color: var(--card-background);
+}
+
+/*Home section*/
+
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#home .home-begin {
+    color: var(--accent-color);
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+#home h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+}
+
+#home h2 {
+    font-size: 2rem;
+    color: var(--secondary-text);
+    margin-bottom: 1.5rem;
+}
+
+.home-content {
+    max-width: 600px;
+    font-size: 1.1rem;
+}
+
+
+.home-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
 
 /* Responsive Design for different Devices*/
 
