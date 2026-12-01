@@ -255,6 +255,39 @@ img {
 }
 
 
+/*about section*/
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.about-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+}
+
+.about-card h3 {
+    font-size: 1.25rem;
+    color: var(--accent-color);
+    margin-bottom: 0.75rem;
+}
+
+.about-card p {
+    font-size: 0.9375rem;
+    color: var(--secondary-text);
+}
+
+.about-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
 /* Responsive Design for different Devices*/
 
 @media (max-width: 768px) {
