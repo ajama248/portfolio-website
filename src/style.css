@@ -257,6 +257,19 @@ img {
 
 /*about section*/
 
+#about-me {
+    min-height: 100vh;
+}
+
+.about-description {
+    max-width: 750px;
+    margin-bottom: 2rem;
+}
+
+.about-description p {
+    margin-bottom: 1rem;
+}
+
 .about-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -286,6 +299,78 @@ img {
     transform: translateY(-4px);
     border-color: var(--accent-color);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+/*Project section*/
+
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    transition: transform 0.2s ease,
+            border-color 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.project-card h3 {
+    font-size: 1.25rem;
+    color: var(--accent-color);
+    margin-bottom: 0.75rem;
+}
+
+.project-description {
+    font-size: 0.9375rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-tech span {
+    background-color: var(--border-color);
+    color: var(--accent-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+}
+
+.project-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.project-links a {
+    color: var(--accent-color);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
 }
 
 /* Responsive Design for different Devices*/
