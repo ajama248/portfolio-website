@@ -50,9 +50,9 @@ img {
 /* Components used*/
 
 .profile-img{
-    width: 80px;
-    height: 80px; 
-    padding: 1rem;
+    width: 200px;
+    height: 200px; 
+    padding: 0.1rem;
     object-fit: cover;
     border-radius: 50%;
     border: 2px solid var(--accent-color);
