@@ -545,6 +545,177 @@ img {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
+
+
+/* Education section*/
+
+
+education-description {
+    max-width: 750px;
+    margin-bottom: 2rem;
+}
+
+
+.education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+.education-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+}
+
+.education-header h3 {
+    color: var(--accent-color);
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.education-location {
+    font-size: 0.875rem;
+}
+
+.education-date {
+    color: var(--accent-color);
+    background-color: var(--border-color);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+
+.education-degree {
+    color: var(--text-color);
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+}
+
+.education-specialization,
+.education-graduation {
+    font-size: 0.9375rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.education-focus {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.education-focus h4 {
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+.education-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.education-tags span {
+    background-color: var(--border-color);
+    color: var(--accent-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.8125rem;
+}
+
+
+.education-card:hover {
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Contact */
+
+.contact-description {
+    max-width: 750px;
+    margin-bottom: 2rem;
+}
+
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+
+    transition: transform 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.contact-card h3 {
+    color: var(--accent-color);
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.contact-card p {
+    font-size: 0.9375rem;
+    margin-bottom: 1rem;
+}
+
+.contact-card a {
+    color: var(--accent-color);
+    font-size: 0.875rem;
+    margin-top: auto;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.contact-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+ 
+
 /* Responsive Design for different Devices*/
 
 @media (max-width: 768px) {
